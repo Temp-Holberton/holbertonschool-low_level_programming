@@ -12,3 +12,4 @@ Low-level C implementations and operations for singly linked lists (`list_t`) us
 | `2-add_node.c` | Function `add_node` that duplicates a string and prepends a new `list_t` node to the start of the list. |
 | `3-add_node_end.c` | Function `add_node_end` that duplicates a string and appends a new `list_t` node to the end of the list. |
 | `4-free_list.c` | Function `free_list` that frees each node's string and node allocation across a `list_t` list. |
+| `100-first.c` | Constructor function that runs before `main` and prints the tortoise message. |
