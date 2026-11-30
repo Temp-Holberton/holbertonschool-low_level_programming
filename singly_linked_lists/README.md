@@ -6,5 +6,6 @@ Low-level C implementations and operations for singly linked lists (`list_t`) us
 
 | File | Description |
 | --- | --- |
-| `lists.h` | Header file with the `list_t` structure definition and function prototypes (`_putchar`, `print_list`). |
+| `lists.h` | Header file with the `list_t` structure definition and function prototypes (`_putchar`, `print_list`, `list_len`). |
 | `0-print_list.c` | Function `print_list` that prints all elements of a `list_t` list (`[0] (nil)` when `str` is `NULL`) and returns the node count. |
+| `1-list_len.c` | Function `list_len` that returns the number of elements in a `list_t` list. |
