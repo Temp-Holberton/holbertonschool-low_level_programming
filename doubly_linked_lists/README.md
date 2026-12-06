@@ -6,6 +6,7 @@ Low-level C implementations and operations for doubly linked lists (`dlistint_t`
 
 | File | Description |
 | --- | --- |
-| `lists.h` | Header file with the `dlistint_t` structure definition and function prototypes (`print_dlistint`, `dlistint_len`). |
+| `lists.h` | Header file with the `dlistint_t` structure definition and function prototypes (`print_dlistint`, `dlistint_len`, `add_dnodeint`). |
 | `0-print_dlistint.c` | Function `print_dlistint` that prints all integer elements of a `dlistint_t` list and returns the node count. |
 | `1-dlistint_len.c` | Function `dlistint_len` that returns the number of elements in a `dlistint_t` list. |
+| `2-add_dnodeint.c` | Function `add_dnodeint` that inserts a new `dlistint_t` node at the beginning of the list. |
