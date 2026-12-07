@@ -30,7 +30,8 @@ static char *dup_str(const char *src)
  *
  * Return: pointer to new node, or NULL on failure
  */
-static hash_node_t *make_node(const char *key, char *val_dup, hash_node_t *next)
+static hash_node_t *make_node(const char *key, char *val_dup,
+		hash_node_t *next)
 {
 	hash_node_t *node;
 	char *key_dup;
