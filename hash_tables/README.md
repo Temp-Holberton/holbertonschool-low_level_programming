@@ -6,6 +6,7 @@ Implementation of a hash table data structure using chaining collision resolutio
 
 | File | Description |
 | --- | --- |
-| `hash_tables.h` | Header file containing data structure definitions (`hash_node_t`, `hash_table_t`) and function prototypes (`hash_table_create`, `hash_djb2`). |
+| `hash_tables.h` | Header file containing data structure definitions (`hash_node_t`, `hash_table_t`) and function prototypes (`hash_table_create`, `hash_djb2`, `key_index`). |
 | `0-hash_table_create.c` | Function `hash_table_create` that allocates and initializes a new hash table of a given size. |
 | `1-djb2.c` | Function `hash_djb2` implementing the `djb2` string hash algorithm. |
+| `2-key_index.c` | Function `key_index` that maps a `djb2` hash value to a valid array index modulo `size`. |
