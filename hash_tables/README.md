@@ -1,0 +1,10 @@
+# Hash Tables
+
+Implementation of a hash table data structure using chaining collision resolution in C, following Betty style and compiling with `gcc -Wall -Werror -Wextra -pedantic -std=gnu89`.
+
+## Files
+
+| File | Description |
+| --- | --- |
+| `hash_tables.h` | Header file containing data structure definitions (`hash_node_t`, `hash_table_t`) and function prototypes (`hash_table_create`). |
+| `0-hash_table_create.c` | Function `hash_table_create` that allocates and initializes a new hash table of a given size. |
